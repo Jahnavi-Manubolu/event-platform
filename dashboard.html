@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="styles/style.css" />
+</head>
+<body>
+  <h1>Welcome, <span id="username"></span>!</h1>
+
+  <h2>All Events</h2>
+  <ul id="eventList"></ul>
+
+  <h2>Your Registrations</h2>
+  <ul id="registrationList"></ul>
+
+  <button onclick="logout()">Logout</button>
+
+  <!-- External JS files -->
+  <script src="js/events.js"></script>
+  <script src="js/registration.js"></script>
+</body>
+</html>

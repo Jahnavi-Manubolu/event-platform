@@ -1,0 +1,24 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Create Event</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+  <h1>Create New Event</h1>
+  <form id="eventForm">
+    <input type="text" id="title" placeholder="Event Title" required /><br/>
+    <input type="text" id="description" placeholder="Description" required /><br/>
+    <input type="date" id="date" required /><br/>
+    <input type="text" id="location" placeholder="Location" required /><br/>
+    <button type="submit">Create Event</button>
+  </form>
+
+  <button onclick="goBack()">Back to Dashboard</button>
+
+  <!-- External JavaScript -->
+  <script src="js/events.js"></script>
+</body>
+</html>
